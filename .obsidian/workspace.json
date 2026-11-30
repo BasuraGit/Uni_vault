@@ -4,19 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "da4c71fe77b4b807",
+        "id": "0c415e146c3499d4",
         "type": "tabs",
         "children": [
           {
-            "id": "6d2983d7d6840156",
+            "id": "efb1531124f431ae",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Semester5/Weitverkehrsnetze/VL/3. Aufbau und Funktionen des Routing und Switchings.pdf",
+                "page": 49,
+                "left": -35,
+                "top": 5,
+                "zoom": 0.42432483120780196
+              },
+              "icon": "lucide-file-text",
+              "title": "3. Aufbau und Funktionen des Routing und Switchings"
+            }
+          },
+          {
+            "id": "f9c5b6264908975b",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Semester5/Weitverkehrsnetze/VL/VL4 - Zeichnungen.md"
+                "file": "Semester5/Weitverkehrsnetze/VL/VL6 - Zeichnungen.md"
               },
               "icon": "excalidraw-icon",
-              "title": "VL4 - Zeichnungen"
+              "title": "VL6 - Zeichnungen"
             }
           }
         ]
@@ -81,7 +97,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 281.6289405822754
   },
   "right": {
     "id": "2d9d1305d5008f2f",
@@ -200,44 +216,44 @@
       "pdf-plus:PDF++: Toggle auto-paste": true
     }
   },
-  "active": "6d2983d7d6840156",
+  "active": "d7b242bf9c72aa0f",
   "lastOpenFiles": [
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/popcorn/codec.py",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/popcorn/__pycache__/codec.cpython-313.pyc",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/steuerung_cli.py",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/requirements.txt",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/__pycache__/Module2.cpython-313.pyc",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/__pycache__/Module1.cpython-313.pyc",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/__pycache__",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/popcorn/Module/__pycache__/storage.cpython-313.pyc",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/popcorn/__pycache__/zustandsautomat.cpython-313.pyc",
-    "Semester5/Weitverkehrsnetze/VL/3. Aufbau und Funktionen des Routing und Switchings.pdf",
+    "Semester5/Weitverkehrsnetze/VL/VL6 - Zeichnungen.md",
     "Semester5/Weitverkehrsnetze/VL/VL4 - Zeichnungen.md",
-    "Semester5/Weitverkehrsnetze/VL/2. Routing am Beispiel von OSPF.pdf",
+    "Semester5/Weitverkehrsnetze/VL/VL5 - Zeichnungen.md",
+    "Semester5/Weitverkehrsnetze/VL/3. Aufbau und Funktionen des Routing und Switchings.pdf",
+    "Semester5/Maschinennahe Vernetzung/VL/VL7 - Zeichnungen.md",
+    "Semester5/Maschinennahe Vernetzung/MV - Master.md",
+    "Semester5/Maschinennahe Vernetzung/VL/4.1.  Einfuehrung OPC-UA.pdf",
+    "Semester5/Maschinennahe Vernetzung/VL/Nicht bestätigt 505325.crdownload",
+    "Semester5/Maschinennahe Vernetzung/VL/4. Anwendungsschicht.pdf",
+    "Semester5/Maschinennahe Vernetzung/VL/Nicht bestätigt 754063.crdownload",
+    "Semester5/Maschinennahe Vernetzung/VL/3. Sicherungsschicht_ geaenderte Folien ab CRC.pdf",
+    "Semester5/Maschinennahe Vernetzung/VL/Nicht bestätigt 968361.crdownload",
+    "Semester5/Maschinennahe Vernetzung/VL/VL6 - Zeichnungen.md",
     "Semester5/Maschinennahe Vernetzung/VL/VL5 -Zeichnungen.md",
-    "Semester5/Maschinennahe Vernetzung/VL/VL4 - Zeichnungen.md",
-    "Semester5/Maschinennahe Vernetzung/VL/Unbenannt.md",
-    "Semester5/Maschinennahe Vernetzung/VL/VL2 - Notizen.md",
-    "Semester5/Maschinennahe Vernetzung/VL/VL2 - Zeichnungen.md",
-    "Semester5/Maschinennahe Vernetzung/VL/VL3 - Zeichnungen.md",
-    "Semester5/Weitverkehrsnetze/U/Übung_3/Übung 3.md",
-    "Semester5/Astronomie/VL/VL3 - Zeichnungen.md",
-    "Semester5/Astronomie/VL/VL1.md",
-    "Semester5/Astronomie/VL/VL2 - Notizen.md",
-    "Semester5/Astronomie/VL/VL2 - Zeichnungen.md",
-    "Semester5/Betriebswirtschaftslere/U/Übung 1.md",
-    "Semester5/Betriebswirtschaftslere/VL/VL1 - Zeichnungen.md",
+    "Semester5/Maschinennahe Vernetzung/VL/3. Sicherungsschicht.pdf",
+    "Semester5/Maschinelles Lernen/U/ml2026_27/Handouts/ML_U07_U08_NN_from_scratch.pdf",
+    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/ideen.txt",
+    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/README.md",
+    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/docs/abbildungen/delivery-schema.png",
+    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/docs/README.md",
+    "Semester5/Maschinelles Lernen/VL/VL1.md",
+    "Semester5/Weitverkehrsnetze/U/Übung_5/Multi Area OSPF.md",
     "Semester5/Betriebswirtschaftslere/VL/Folien - Excalidraw.md",
-    "Semester5/Weitverkehrsnetze/VL/VL3 - Zeichnungen.md",
-    "Semester5/Weitverkehrsnetze/VL/VL1 - Zeichnungen.md",
+    "Semester5/Betriebswirtschaftslere/U/Übung 1.md",
+    "Semester5/Astronomie/VL/VL5 - Madde.md",
+    "Semester5/Astronomie/VL/VL4 OFFEN - Europa und Monde des Jupiters.md",
+    "Semester5/Numerische Mathematik/U/OptimizationDemoCode/Doku/Set_update_Doku.md",
+    "Semester5/Numerische Mathematik/U/OptimizationDemoCode/Set_update_Doku.md",
+    "Unbenannt.md",
+    "Semester5/Numerische Mathematik/U/OptimizationDemoCode/TSP_proof.md",
+    "Semester5/Maschinennahe Vernetzung/VL/Drawing 2026-11-20 08.24.55.excalidraw.md",
+    "Semester5/Maschinennahe Vernetzung/VL/VL4 - Zeichnungen.md",
     "Semester5/Maschinelles Lernen/ML - Master.md",
-    "Semester5/Maschinelles Lernen/U/ml2026_27/README.md",
-    "Semester5/Weitverkehrsnetze/VL/Unbenannt.md",
-    "Semester5/Weitverkehrsnetze/WV - Master.md",
-    "Semester5/Astronomie/VL/Unbenannt.md",
-    "Semester5/Astronomie/VL/Unbenannt 1.md",
-    "Semester5/Astronomie/AST - Master.md",
-    "Semester5/Semester 5 Master.md",
+    "Semester5/Astronomie/VL/VL2 - Orbits - Zeichnungen.md",
+    "Semester5/Astronomie/VL/VL2 - Orbits - Notizen.md",
+    "Semester5/Astronomie/VL/VL1.md",
     "Semester5/Weitverkehrsnetze/VL/Router table.png",
     "Unbenannt.canvas",
     "Semester5/Betriebswirtschaftslere/Unbenannt.canvas",

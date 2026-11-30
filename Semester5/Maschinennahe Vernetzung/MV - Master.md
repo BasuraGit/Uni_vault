@@ -21,3 +21,5 @@
 ## Benotung
 Bonuspunkte: Projektbericht + Präsentation
 Prüfungsrelevant: Vorlesung + Praktikum
+
+CRC Aufgabe 100% in Klausur
