@@ -4,35 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "0c415e146c3499d4",
+        "id": "7cb540d0fea94e99",
         "type": "tabs",
         "children": [
           {
-            "id": "efb1531124f431ae",
+            "id": "90854c581c244fd2",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Semester5/Weitverkehrsnetze/VL/3. Aufbau und Funktionen des Routing und Switchings.pdf",
-                "page": 49,
-                "left": -35,
-                "top": 5,
-                "zoom": 0.42432483120780196
-              },
-              "icon": "lucide-file-text",
-              "title": "3. Aufbau und Funktionen des Routing und Switchings"
-            }
-          },
-          {
-            "id": "f9c5b6264908975b",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Semester5/Weitverkehrsnetze/VL/VL6 - Zeichnungen.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "VL6 - Zeichnungen"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Neuer Tab"
             }
           }
         ]
@@ -198,7 +180,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -216,12 +199,12 @@
       "pdf-plus:PDF++: Toggle auto-paste": true
     }
   },
-  "active": "d7b242bf9c72aa0f",
+  "active": "90854c581c244fd2",
   "lastOpenFiles": [
     "Semester5/Weitverkehrsnetze/VL/VL6 - Zeichnungen.md",
+    "Semester5/Weitverkehrsnetze/VL/3. Aufbau und Funktionen des Routing und Switchings.pdf",
     "Semester5/Weitverkehrsnetze/VL/VL4 - Zeichnungen.md",
     "Semester5/Weitverkehrsnetze/VL/VL5 - Zeichnungen.md",
-    "Semester5/Weitverkehrsnetze/VL/3. Aufbau und Funktionen des Routing und Switchings.pdf",
     "Semester5/Maschinennahe Vernetzung/VL/VL7 - Zeichnungen.md",
     "Semester5/Maschinennahe Vernetzung/MV - Master.md",
     "Semester5/Maschinennahe Vernetzung/VL/4.1.  Einfuehrung OPC-UA.pdf",
