@@ -4,19 +4,76 @@
     "type": "split",
     "children": [
       {
-        "id": "a955d305f34b1c7c",
+        "id": "c029ab268766d5e5",
         "type": "tabs",
         "children": [
           {
-            "id": "22de1341aefd472f",
+            "id": "09a5643e6c27692a",
             "type": "leaf",
             "state": {
-              "type": "video",
+              "type": "split-diff-view",
               "state": {
-                "file": "Semester5/Maschinennahe Vernetzung/Skripte/Video Kommunikationsschichten-Bituebertragungsschicht Teil 2.mp4"
+                "aFile": "Semester5/Numerische Mathematik/U/OptimizationDemoCode",
+                "bFile": "Semester5/Numerische Mathematik/U/OptimizationDemoCode",
+                "aRef": "HEAD",
+                "bRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Video Kommunikationsschichten-Bituebertragungsschicht Teil 2"
+              "icon": "diff",
+              "title": "Diff: OptimizationDemoCode  (Index)"
+            }
+          },
+          {
+            "id": "fabeb32365bcbfbb",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Semester5/Maschinennahe Vernetzung/U/Unterlagen - Kommunikationsysteme/Analyse-L2.pdf",
+                "page": 1,
+                "left": -22,
+                "top": 573,
+                "zoom": 0.6753169958137067
+              },
+              "icon": "lucide-file-text",
+              "title": "Analyse-L2"
+            }
+          },
+          {
+            "id": "5fff28e8ddfde29f",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Semester5/Maschinennahe Vernetzung/U/Unterlagen - Kommunikationsysteme/Analyse-Systemanlauf.pdf",
+                "page": 1,
+                "left": -22,
+                "top": 656,
+                "zoom": 0.6753169958137066
+              },
+              "icon": "lucide-file-text",
+              "title": "Analyse-Systemanlauf"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7e5e997aed71eff1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d4a2abde598e4a94",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Semester5/Maschinennahe Vernetzung/U/Unterlagen - Kommunikationsysteme/Edgar Jaeger - Industrial Ethernet (Kap. 4 EtherCAT).pdf",
+                "page": 8,
+                "left": 281,
+                "top": 359,
+                "zoom": 0.76
+              },
+              "icon": "lucide-file-text",
+              "title": "Edgar Jaeger - Industrial Ethernet (Kap. 4 EtherCAT)"
             }
           }
         ]
@@ -81,7 +138,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.6130714416504
+    "width": 309.5654640197754,
+    "collapsed": true
   },
   "right": {
     "id": "2d9d1305d5008f2f",
@@ -200,45 +258,44 @@
       "pdf-plus:PDF++: Toggle auto-paste": true
     }
   },
-  "active": "22de1341aefd472f",
+  "active": "884d7f237046eee1",
   "lastOpenFiles": [
-    "Semester5/Maschinennahe Vernetzung/Skripte/Video Kommunikationsschichten-Bituebertragungsschicht Teil 1.mp4",
-    "Semester5/Maschinennahe Vernetzung/Skripte/Video Kommunikationsschichten-Bituebertragungsschicht Teil 2.mp4",
-    "Semester5/Weitverkehrsnetze/VL/VL7 - Zeichnungen.md",
-    "Semester5/Weitverkehrsnetze/U/Übung_6/Configure IPv6 Addresses on Network Devices.pdf",
-    "Semester5/Weitverkehrsnetze/U/Übung_6/Configure IPv6 Adresses.md",
-    "Semester5/Weitverkehrsnetze/U/Übung_6/Identify IPv6 Addresses.pdf",
-    "Semester5/Weitverkehrsnetze/U/Übung_6/Identify IPv6 Addresses.md",
-    "Semester5/Weitverkehrsnetze/U/Übung_6/Configure IPv6 Adresses.pkt~",
-    "Semester5/Weitverkehrsnetze/U/Übung_6/Configure IPv6 Adresses.pkt",
-    "Semester5/Weitverkehrsnetze/U/Übung_6/Nicht bestätigt 133238.crdownload",
-    "Semester5/Weitverkehrsnetze/U/Übung_6/Nicht bestätigt 352084.crdownload",
-    "Semester5/Weitverkehrsnetze/U/Übung_6",
-    "Semester5/Weitverkehrsnetze/U/Neuer Ordner",
-    "Semester5/Weitverkehrsnetze/VL/VL1 - Zeichnungen.md",
-    "Semester5/Betriebswirtschaftslere/VL/Folien - Excalidraw.md",
-    "Semester5/Numerische Mathematik/VL/VL1 Grundlagen 2026.pdf",
     "Semester5/Maschinennahe Vernetzung/U/Komm. System Analyse.md",
+    "Semester5/Maschinennahe Vernetzung/VL/VL8 - Zeichnungen.md",
+    "Semester5/Maschinennahe Vernetzung/VL/VL7 - Zeichnungen.md",
+    "Semester5/Maschinennahe Vernetzung/VL/VL6 - Zeichnungen.md",
+    "Semester5/Maschinennahe Vernetzung/VL/VL5 -Zeichnungen.md",
+    "Semester5/Maschinennahe Vernetzung/U/Unterlagen - Kommunikationsysteme/Edgar Jaeger - Industrial Ethernet (Kap. 4 EtherCAT).pdf",
+    "Semester5/Maschinennahe Vernetzung/U/Unterlagen - Kommunikationsysteme/Analyse-L2.pdf",
+    "Semester5/Maschinennahe Vernetzung/U/Unterlagen - Kommunikationsysteme/Analyse-Systemanlauf.pdf",
+    "Semester5/Maschinennahe Vernetzung/U/Inhalt_Dokumentation.md",
+    "Semester5/Maschinennahe Vernetzung/VL/VL9 - Zeichnungen.md",
+    "Semester5/Weitverkehrsnetze/VL/VL8 - Zeichnungen.md",
+    "Semester5/Weitverkehrsnetze/Skripte/Einfuehrung in IPv6.pdf",
+    "Semester5/Weitverkehrsnetze/Skripte/5. Internetzugangstechnologien am Beispiel von xDSL.pdf",
+    "Semester5/Weitverkehrsnetze/Skripte/Nicht bestätigt 628455.crdownload",
+    "Semester5/Weitverkehrsnetze/Skripte/4. Virtuelle Netze (VLAN).pdf",
+    "Semester5/Weitverkehrsnetze/Skripte/Nicht bestätigt 115568.crdownload",
+    "Semester5/Weitverkehrsnetze/VL/VL4 - Zeichnungen.md",
+    "Semester5/Weitverkehrsnetze/VL/VL5 - Zeichnungen.md",
+    "Semester5/Weitverkehrsnetze/VL/VL6 - Zeichnungen.md",
+    "Semester5/Weitverkehrsnetze/VL/VL7 - Zeichnungen.md",
+    "Semester5/Maschinennahe Vernetzung/Skripte/4. Anwendungsschicht.pdf",
+    "Semester5/Maschinennahe Vernetzung/VL/Unbenannt.md",
     "Semester5/Maschinennahe Vernetzung/VL/VL2 - Zeichnungen.md",
     "Semester5/Maschinennahe Vernetzung/VL/VL3 - Zeichnungen.md",
     "Semester5/Maschinennahe Vernetzung/VL/VL4 - Zeichnungen.md",
-    "Semester5/Maschinennahe Vernetzung/VL/VL5 -Zeichnungen.md",
-    "Semester5/Maschinennahe Vernetzung/VL/VL6 - Zeichnungen.md",
-    "Semester5/Maschinennahe Vernetzung/VL/VL7 - Zeichnungen.md",
-    "Semester5/Weitverkehrsnetze/VL/VL6 - Zeichnungen.md",
-    "Semester5/Weitverkehrsnetze/VL/VL5 - Zeichnungen.md",
-    "Semester5/Maschinennahe Vernetzung/VL/VL8 - Zeichnungen.md",
+    "Semester5/Numerische Mathematik/VL/VL5 Quadratische lokale Verfahren.pdf",
+    "Semester5/Weitverkehrsnetze/U/Case_Study/WV - Case Study.md",
+    "Semester5/Numerische Mathematik/VL/VL5 - Fehler in Folie.md",
+    "Semester5/Numerische Mathematik/U/OptimizationDemoCode/Doku/Aufgabe3-3.md",
+    "Semester5/Numerische Mathematik/U/OptimizationDemoCode/Doku/Teilaufgabe_3.3.md",
+    "Semester5/Betriebswirtschaftslere/VL/Folien - Excalidraw.md",
+    "Semester5/Weitverkehrsnetze/U/Übung_6/Configure IPv6 Adresses.md",
+    "Semester5/Weitverkehrsnetze/U/Übung_6/Identify IPv6 Addresses.md",
+    "Semester5/Weitverkehrsnetze/VL/VL1 - Zeichnungen.md",
     "Semester5/Astronomie/VL/VL5 - Madde.md",
-    "Semester5/Weitverkehrsnetze/VL/VL4 - Zeichnungen.md",
-    "Semester5/Maschinennahe Vernetzung/MV - Master.md",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/README.md",
     "Semester5/Maschinennahe Vernetzung/MV---Praktikum/docs/abbildungen/delivery-schema.png",
-    "Semester5/Maschinennahe Vernetzung/MV---Praktikum/docs/README.md",
-    "Semester5/Maschinelles Lernen/VL/VL1.md",
-    "Semester5/Weitverkehrsnetze/U/Übung_5/Multi Area OSPF.md",
-    "Semester5/Betriebswirtschaftslere/U/Übung 1.md",
-    "Semester5/Astronomie/VL/VL4 OFFEN - Europa und Monde des Jupiters.md",
-    "Semester5/Numerische Mathematik/U/OptimizationDemoCode/Doku/Set_update_Doku.md",
     "Semester5/Weitverkehrsnetze/VL/Router table.png",
     "Unbenannt.canvas",
     "Semester5/Betriebswirtschaftslere/Unbenannt.canvas",
