@@ -18,6 +18,20 @@ direction_dict = {
     "-": [False, False, True, True]
 }
 
+blocked_dict = {
+    0: ["-", "F", "7"],
+    1: ["-", "J", "L"],
+    2: ["|", "F", "L"],
+    3: ["|", "7", "J"],
+}
+
+forced_dict = {
+    0: ["|", "L", "J"],
+    1: ["|", "F", "7"],
+    2: ["-", "J", "7"],
+    3: ["-", "L" ,"F"],
+}
+
 def top_impossible(row, column):
     if row == 0:
         return True
@@ -172,6 +186,18 @@ def Task1():
                 if new_char != ".":
                     Field[row_idx][col_idx] = new_char
                     changes += 1
+    
+def Task2():
+    while not(loop_runner(0,0)):
+        for row_idx, row in enumerate(Field):
+            for col_idx, char in enumerate(row):
+                if char != ".":
+                    continue
+                status = get_status(row_idx, col_idx)
+                possible = ~status[:4]
+                forced = status[4:]
+                if sum(status) == 2:
+
 
     time_sum = 0
     costs = {"|": 2, "-": 3, "F": 5, "7": 7, "L": 11, "J": 13}
@@ -183,13 +209,5 @@ def Task1():
             time_sum += costs[char] * (1+ row_idx + col_idx * 1000)
     
     print(time_sum)
-    
-def Task2():
-    while not(loop_runner(0,0)):
-        for row_idx, row in enumerate(Field):
-            for col_idx, char in enumerate(row):
-                if char != ".":
-                    continue
-                status = get_status(row_idx, col_idx)
-                if any(status):
+
 Task1()
