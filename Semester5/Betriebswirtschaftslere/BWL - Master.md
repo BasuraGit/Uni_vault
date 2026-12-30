@@ -7,3 +7,8 @@ Prüfung Klausur
 [[Semester5/Betriebswirtschaftslere/VL/VL1 - Zeichnungen|VL1 - Zeichnungen]]
 
 
+Klausur:
+Matheformeln helfen basically zum bestehen:
+Maschinenplanung
+Leverage und Rendite
+Abschreibungen
