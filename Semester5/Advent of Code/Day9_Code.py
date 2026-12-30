@@ -115,7 +115,7 @@ def get_status(row, column):
              right_forced(row, column)])
 
 def map_status(status):
-    possible = [not(value) for value in status[:4]]
+    possible = ~status[:4]
     forced = status[4:]
     
     if sum(possible) == 2:
@@ -194,10 +194,17 @@ def Task2():
                 if char != ".":
                     continue
                 status = get_status(row_idx, col_idx)
-                possible = ~status[:4]
+                impossible = status[:4]
                 forced = status[4:]
-                if sum(status) == 2:
-
+                if any(impossible) and any(forced):
+                    blocked_idx = impossible.index(True)
+                    forced_idx = forced.index(True)
+                    chars_to_try = [char for char in blocked_dict[blocked_idx] 
+                                    if char in forced_dict[forced_idx]]
+                    new_char = check_chars_for_loop(chars_to_try)
+                    if len(new_char) == 1:
+                        Field[row_idx][col_idx] = char
+                        
 
     time_sum = 0
     costs = {"|": 2, "-": 3, "F": 5, "7": 7, "L": 11, "J": 13}
